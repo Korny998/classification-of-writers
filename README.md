@@ -11,9 +11,9 @@ A Keras / TensorFlow project designed to identify authors of Russian classical l
 
 ```bash
 ├── constants.py # Project configuration constants
-├── dataset.py # Dataset download, preprocessing & augmentation
+├── dataset.py # Dataset download, preprocessing
 ├── graphs_example.py # Visualization functions (training curves, confusion matrix)
-├── model.py # CNN model definition
+├── model.py # Model definition
 ├── train.py # Training script
 ├── dataset/ # Auto-created dataset folder
 └── README.md # Project documentation
@@ -115,9 +115,9 @@ The model classifies texts among: Dostoevsky, Tolstoy, Turgenev, Chekhov, Lermon
 
 * Processing Pipeline
 
-- Tokenization: Uses a dictionary of the top 10,000 words.
-- Sliding Window: To increase the training sample size, texts are split into overlapping windows.
-- Balancing: The dataset is filtered and balanced based on the median sequence length of the authors' works.
+1. Tokenization: Uses a dictionary of the top 10,000 words.
+2. Sliding Window: To increase the training sample size, texts are split into overlapping windows.
+3. Balancing: The dataset is filtered and balanced based on the median sequence length of the authors' works.
 
 # Visualization
 
